@@ -1,0 +1,18 @@
+{
+  "name": "carscout",
+  "displayName": "CarScout",
+  "version": "0.1.3",
+  "description": "Set up your used-car search, change its filters, and review your saved matches in chat. Decode a VIN, check model-year recalls, and read aggregate market data without an account.",
+  "author": {
+    "name": "Bruno Pizzotti Amorim",
+    "email": "support@usecarscout.com",
+    "url": "https://usecarscout.com"
+  },
+  "homepage": "https://usecarscout.com/tools/mcp",
+  "keywords": ["used cars", "car search", "VIN", "recalls"],
+  "icon": "./assets/icon.svg",
+  "documentationUrl": "https://usecarscout.com/tools/mcp",
+  "supportUrl": "https://usecarscout.com/terms#contact",
+  "privacyPolicyUrl": "https://usecarscout.com/privacy",
+  "termsOfServiceUrl": "https://usecarscout.com/terms"
+}

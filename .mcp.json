@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "carscout": {
+      "type": "http",
+      "url": "https://mcp.usecarscout.com/mcp"
+    }
+  }
+}

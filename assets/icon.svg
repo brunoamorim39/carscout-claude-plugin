@@ -1,0 +1,16 @@
+<svg width="4000" height="4000" viewBox="0 0 4000 4000" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_11_56)">
+<path d="M2000 3718.75C2949.24 3718.75 3718.75 2949.24 3718.75 2000C3718.75 1050.76 2949.24 281.25 2000 281.25C1050.76 281.25 281.25 1050.76 281.25 2000C281.25 2949.24 1050.76 3718.75 2000 3718.75Z" stroke="#1A4D3E" stroke-width="144"></path>
+<path d="M985 1656V1016H1625" stroke="#D97706" stroke-width="164" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M2375 1016H3015V1656" stroke="#D97706" stroke-width="164" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M985 2375V3015H1625" stroke="#D97706" stroke-width="164" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M2375 3015H3015V2375" stroke="#D97706" stroke-width="164" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M1078.12 2000C1348.96 1578.12 1656.25 1367.19 2000 1367.19C2343.75 1367.19 2651.04 1578.12 2921.88 2000C2651.04 2421.88 2343.75 2632.81 2000 2632.81C1656.25 2632.81 1348.96 2421.88 1078.12 2000Z" stroke="#D97706" stroke-width="128"></path>
+<path d="M2000 2375C2207.11 2375 2375 2207.11 2375 2000C2375 1792.89 2207.11 1625 2000 1625C1792.89 1625 1625 1792.89 1625 2000C1625 2207.11 1792.89 2375 2000 2375Z" stroke="#D97706" stroke-width="96"></path>
+</g>
+<defs>
+<clipPath id="clip0_11_56">
+<rect width="4000" height="4000" fill="white"></rect>
+</clipPath>
+</defs>
+</svg>
