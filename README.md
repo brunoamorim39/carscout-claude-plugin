@@ -2,7 +2,7 @@
 
 CarScout watches used-car listings for the exact car you want, down to trim and color. Each scout is checked about every 24 hours, and new matches and price drops arrive in one daily email. This plugin lets you run your scouts from a Claude chat.
 
-Scout tools need a paid [CarScout](https://usecarscout.com) account. VIN, recall, and market tools work without one.
+Scout tools require a [CarScout](https://usecarscout.com) subscription ($5/week, $15/month, or $99/year). VIN, recall, and market tools work without one.
 
 ## What you can do
 
