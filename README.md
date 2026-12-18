@@ -2,13 +2,13 @@
 
 CarScout watches used-car listings for the exact car you want, down to trim and color. Each scout is checked about every 24 hours, and new matches and price drops arrive in one daily email. This plugin lets you run your scouts from a Claude chat.
 
-Scout tools require a [CarScout](https://usecarscout.com) subscription ($5/week, $15/month, or $99/year). VIN, recall, and market tools work without one.
+Scout tools require an active [CarScout](https://usecarscout.com) Search Pass ($19 one-time for 30 days or $49 one-time for 90 days; both expire automatically) or Annual plan ($99/year). Every plan includes 3 scouts. VIN, recall, and US/Brazil market tools work without an account.
 
 ## What you can do
 
 - Create, edit, or delete a scout: make, model, trim, years, price, mileage, colors, features, and distance from your ZIP code. For example: "a 2019–2022 Subaru Outback Touring in Ice Silver, under 60,000 miles, within 50 miles of 94107."
 - Review the matches your own scouts saved, and dismiss the ones you don't want.
-- Decode a VIN, check model-year NHTSA recalls, and see dated average asking prices and EPA fuel economy for a model year.
+- Decode a VIN, check model-year NHTSA recalls, and see dated average asking prices and EPA fuel economy in the US or asking prices in BRL in Brazil.
 
 The first time you use a scout tool, Claude asks you to sign in to CarScout.
 
